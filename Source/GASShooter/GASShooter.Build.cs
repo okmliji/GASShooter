@@ -16,7 +16,9 @@ public class GASShooter : ModuleRules
 			"GameplayAbilities",
 			"GameplayTags",
 			"GameplayTasks",
-			"Paper2D"
+			"Paper2D",
+			"GenericGameplayAbilities",
+			"GenericGameplayAttributes"
 		});
 
 		// Uncomment if you are using online features

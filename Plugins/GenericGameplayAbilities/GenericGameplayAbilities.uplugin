@@ -1,0 +1,74 @@
+{
+	"FileVersion": 3,
+	"Version": 6,
+	"VersionName": "1.3.2",
+	"FriendlyName": "GenericGameplayAbilities",
+	"Description": "Extensions of Gameplay Ability System, make it more blueprint accessible.",
+	"Category": "Gameplay",
+	"CreatedBy": "YuewuDev",
+	"CreatedByURL": "https://yuewu.dev/en",
+	"DocsURL": "https://k12oekrxfs.larksuite.com/wiki/Sapzwv6GtiJHLpkyZCDuAbmEs1g",
+	"FabURL": "com.epicgames.launcher://ue/Fab/product/f2ab3b0e-ad1a-4572-a0f1-3ebd66c94fba",
+	"MarketplaceURL": "com.epicgames.launcher://ue/Fab/product/f2ab3b0e-ad1a-4572-a0f1-3ebd66c94fba",
+	"SupportURL": "https://discord.com/invite/xMRXAB2",
+	"EngineVersion": "5.3.0",	
+	"CanContainContent": false,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "GenericGameplayAbilities",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Android",
+				"Linux"
+			]
+		},
+		{
+			"Name": "GenericGameplayAttributes",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Android",
+				"Linux",
+				"LinuxArm64"
+			]
+		},
+		{
+			"Name": "GenericGameplayAbilitiesEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]			
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "EnhancedInput",
+			"Enabled": true
+		},
+		{
+			"Name": "GameplayAbilities",
+			"Enabled": true
+		},
+		{
+			"Name": "ModularGameplay",
+			"Enabled": true
+		},
+		{
+			"Name": "TargetingSystem",
+			"Enabled": true
+		},
+		{
+			"Name": "StateTree",
+			"Enabled": true
+		},
+		{
+			"Name": "GameplayStateTree",
+			"Enabled": true
+		}
+	]
+}
